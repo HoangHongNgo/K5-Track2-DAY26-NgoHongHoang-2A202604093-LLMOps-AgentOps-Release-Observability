@@ -9,10 +9,28 @@
       "commit_message": "v1 baseline production",
       "created_at": "2026-12-12T16:18:48+00:00",
       "langfuse_version": null
+    },
+    {
+      "version": 2,
+      "digest": "sha256:eb89094a67c214c9",
+      "bundle_path": "release/bundles/v2.yaml",
+      "model": "logix-mini",
+      "commit_message": "v2: define escalation criteria and priority levels with an example",
+      "created_at": "2026-12-12T16:23:25+00:00",
+      "langfuse_version": null
+    },
+    {
+      "version": 3,
+      "digest": "sha256:7eb3af7675a47a1c",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-mini",
+      "commit_message": "Đồng bộ naming camelCase theo Order API v2",
+      "created_at": "2026-12-12T16:23:39+00:00",
+      "langfuse_version": null
     }
   ],
   "labels": {
-    "production": 1
+    "production": 2
   },
   "label_history": [
     {
@@ -21,6 +39,27 @@
       "to": 1,
       "at": "2026-12-12T16:18:48+00:00",
       "reason": "bootstrap"
+    },
+    {
+      "label": "production",
+      "from": 1,
+      "to": 2,
+      "at": "2026-12-12T16:23:25+00:00",
+      "reason": "rel-2b62b07cda: PASS"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T16:23:51+00:00",
+      "reason": "rel-f3fad49de6: FAIL; emergency-promotion-v1: Lab incident drill: temporary emergency promotion to observe schema regression, rollback ready (INC-202604093)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T16:23:52+00:00",
+      "reason": "rollback: Tool contract regression orderId vs order_id; restore validated v2 (INC-202604093)"
     }
   ]
 }

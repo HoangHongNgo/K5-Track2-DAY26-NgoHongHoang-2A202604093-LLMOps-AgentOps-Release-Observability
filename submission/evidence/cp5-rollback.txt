@@ -1,0 +1,2 @@
+Đã rollback: production -> v2 (release rel-042997080a)
+CLI elapsed seconds: 0.514
