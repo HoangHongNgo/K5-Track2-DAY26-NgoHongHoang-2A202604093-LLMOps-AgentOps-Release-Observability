@@ -1,0 +1,3 @@
+Secret scan: PASS; .env ignored and no configured keys in tracked/submission files.
+Protected-file check: PASS; original files unchanged.
+Production registry: v2.
