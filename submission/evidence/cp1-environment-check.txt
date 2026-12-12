@@ -1,0 +1,1 @@
+Thiếu biến môi trường: LANGFUSE_PUBLIC_KEY, GOOGLE_API_KEY -> điền vào D:\VinAI\MLOps\K5-Track2-DAY26-NgoHongHoang-2A202604093-LLMOps-AgentOps-Release-Observability\.env

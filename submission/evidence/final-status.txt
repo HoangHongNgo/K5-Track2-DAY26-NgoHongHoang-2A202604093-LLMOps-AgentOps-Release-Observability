@@ -1,0 +1,11 @@
+production -> v2 sha256:eb89094a67c214c9 (release/bundles/v2.yaml)
+  v1 sha256:417e8368e80dc27a logix-mini release/bundles/v1.yaml | v1 baseline production
+  v2 sha256:eb89094a67c214c9 logix-mini release/bundles/v2.yaml | v2: define escalation criteria and priority levels with an example <- production
+  v3 sha256:7eb3af7675a47a1c logix-mini release/bundles/v3-hotfix.yaml | Đồng bộ naming camelCase theo Order API v2
+
+Audit gần nhất:
+  2026-12-12T16:23:25+00:00 rel-2b8d623f8a INCONCLUSIVE paused             v2 -> production v1
+  2026-12-12T16:23:25+00:00 rel-2b62b07cda PASS         promoted           v2 -> production v2
+  2026-12-12T16:23:39+00:00 rel-a511a8062e FAIL         blocked            v3 -> production v2
+  2026-12-12T16:23:51+00:00 rel-f3fad49de6 FAIL         override-promoted  v3 -> production v3
+  2026-12-12T16:23:52+00:00 rel-042997080a ROLLBACK     rolled-back        v2 -> production v2
