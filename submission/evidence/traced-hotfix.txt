@@ -1,0 +1,3 @@
+v3-hotfix.yaml [sha256:7eb3af7675a47a1c] dataset ds-d89d5d33ec
+  n=20 (chấm 20, coverage 100.0%) | score 80.0% [cat 90.0%, pri 65.0%, esc 85.0%] | json_valid 100.0% | tool_err 100.0% | p95 2152 ms | cost/item $0.000083
+  report: submission\reports\traced-hotfix.json

@@ -65,7 +65,7 @@ def decide(baseline: dict, candidate: dict, policy: dict) -> dict:
         reasons.extend(f"{label}: missing {key}" for key in missing)
         if metrics.get("n") is not None and metrics["n"] < policy["min_samples"]:
             reasons.append(f"{label}: n {metrics['n']} < min_samples {policy['min_samples']}")
-        if metrics.get("judge_coverage") is not None and metrics["judge_coverage"] < policy["min_judge_coverage"] - EPS:
+        if metrics.get("judge_coverage") is not None and metrics["judge_coverage"] < policy["min_judge_coverage"]:
             reasons.append(f"{label}: judge_coverage {metrics['judge_coverage']} < {policy['min_judge_coverage']}")
     for key in ("p95_latency_ms", "cost_per_item_usd"):
         if baseline.get(key) is not None and baseline[key] <= 0:

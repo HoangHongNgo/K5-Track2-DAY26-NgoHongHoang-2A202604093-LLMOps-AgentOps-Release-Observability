@@ -1,0 +1,1 @@
+PASS: retrieved 521 server observations; named trace tags/metadata, pipeline agents/tokens, feedback subject/value/type/comment, all 60 v1/v2/hotfix traces with version/model/tokens/cost/user/session and hotfix tool errors verified.

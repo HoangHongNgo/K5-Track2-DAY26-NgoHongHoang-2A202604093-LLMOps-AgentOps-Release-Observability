@@ -1,3 +1,3 @@
-Secret scan: PASS; .env ignored and no configured keys in tracked/submission files.
+Secret scan: PASS; .env ignored and no credentials in files intended for Git. Public project ID is not a secret.
 Protected-file check: PASS; original files unchanged.
-Production registry: v2.
+Production registry: v2. Latest audit contains paused/promoted/blocked/override-promoted/rolled-back.

@@ -116,3 +116,8 @@ def test_psi_union_zero_and_identity():
     value = psi({'a':1}, {'b':1})
     assert value > .2
     assert value == pytest.approx(psi({'b':1}, {'a':1}))
+
+
+def test_evidence_coverage_cannot_round_up_to_minimum(policy, metrics):
+    result = decide(metrics(), metrics(judge_coverage=policy["min_judge_coverage"] - 1e-10), policy)
+    assert result["decision"] == "INCONCLUSIVE"

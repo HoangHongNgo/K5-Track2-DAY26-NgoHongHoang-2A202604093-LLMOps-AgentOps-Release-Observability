@@ -1,1 +1,1 @@
-PASS: replayed 13 evaluation reports; all metrics and ticket outputs match exactly.
+PASS: replayed 25 evaluation reports; all metrics and ticket outputs match exactly.

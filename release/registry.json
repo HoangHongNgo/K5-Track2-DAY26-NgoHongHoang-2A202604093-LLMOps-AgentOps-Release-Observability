@@ -60,6 +60,34 @@
       "to": 2,
       "at": "2026-12-12T16:23:52+00:00",
       "reason": "rollback: Tool contract regression orderId vs order_id; restore validated v2 (INC-202604093)"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 1,
+      "at": "2026-12-12T16:34:53+00:00",
+      "reason": "rollback: Replay release drill with authenticated tracing; immutable baseline preserved (INC-TRACE-202604093)"
+    },
+    {
+      "label": "production",
+      "from": 1,
+      "to": 2,
+      "at": "2026-12-12T16:35:07+00:00",
+      "reason": "rel-4a1a982c22: PASS"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T16:35:20+00:00",
+      "reason": "rel-cbbfa41a47: FAIL; emergency-promotion-v1: Lab incident drill: temporary emergency promotion to observe schema regression, rollback ready (INC-202604093)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T16:35:28+00:00",
+      "reason": "rollback: Tool contract regression orderId vs order_id; restore validated v2 (INC-202604093)"
     }
   ]
 }
